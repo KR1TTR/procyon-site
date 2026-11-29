@@ -17,8 +17,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Tab name and icon differ from the Procyon program's ("Procyon" + plain raccoon) -->
-<title>Procyon – friendly FT8 and FT4 station software</title>
-<meta name="description" content="Procyon: friendly FT8 and FT4 station software for amateur radio. Free and open source, for Linux, Windows and macOS.">
+<title>Procyon – friendly FT8, FT4 and JS8 station software</title>
+<meta name="description" content="Procyon: friendly FT8, FT4 and JS8 station software for amateur radio. Free and open source, for Linux, Windows and macOS.">
 <link rel="icon" href="images/site-icon.svg" type="image/svg+xml">
 <style>
   /* Colours: the same ones Procyon itself uses. */
@@ -144,10 +144,10 @@
 
 <header class="wrap">
   <img class="logo" src="images/logo-tagline.svg" alt="Procyon - friendly digital ham software">
-  <p class="tagline">FT8 and FT4 for your station, made simple and friendly.</p>
+  <p class="tagline">FT8, FT4 and JS8 for your station, made simple and friendly.</p>
   <!-- The version and date fill themselves in from GitHub (script at the end);
        ** UPDATE ** this text only matters if GitHub can't be reached -->
-  <p class="sub"><span class="beta" id="betaPill" hidden>BETA</span> <span id="relVersion">Version 1.0</span> · Free and open source (GPLv3)</p>
+  <p class="sub"><span class="beta" id="betaPill" hidden>BETA</span> <span id="relVersion">Version 1.1</span> · Free and open source (GPLv3)</p>
   <div class="buttons">
     <!-- Becomes "Download for Windows" (or Mac / Linux) for the visitor's computer -->
     <a class="btn main" id="heroDownload" href="#download">Download</a>
@@ -169,8 +169,8 @@
         <p>Procyon decodes FT8 and FT4 itself with <b>tpdec</b>, its own decoder, tested side by side with WSJT-X on hours of real band recordings. Strong signals show up first, weaker ones follow as it digs deeper.</p>
       </div>
       <div class="card">
-        <h3>FT8 and FT4</h3>
-        <p>One switch next to the band. FT4's 7.5-second cycles make QSOs twice as fast, handy for contests.</p>
+        <h3>FT8, FT4 and JS8</h3>
+        <p>Pick the mode next to the band. FT4's 7.5-second cycles make QSOs twice as fast. <b>New in 1.1:</b> JS8 keyboard chat with JS8Call users, on a chat screen of its own.</p>
       </div>
       <div class="card">
         <h3>Click and the QSO runs itself</h3>
@@ -209,7 +209,7 @@
     <div class="shots">
       <figure>
         <a href="images/screenshot-ft4.jpg?v=0.9.64"><img src="images/screenshot-ft4.jpg?v=0.9.64" alt="Procyon in FT4 mode, with its faster 7.5-second cycles" width="2400" height="1350" loading="lazy"></a>
-        <figcaption><b>FT4.</b> Same screen, one switch: QSOs in half the time.</figcaption>
+        <figcaption><b>FT4.</b> Same screen, another mode: QSOs in half the time.</figcaption>
       </figure>
       <figure>
         <a href="images/screenshot-pota.jpg?v=0.9.64"><img src="images/screenshot-pota.jpg?v=0.9.64" alt="Procyon during a POTA activation: the POTA 3/10 counter in the header and park references in the logbook" width="2400" height="1350" loading="lazy"></a>
@@ -316,6 +316,7 @@
   <p>Procyon builds on:</p>
   <ul>
     <li><a href="https://wsjt.sourceforge.io">WSJT-X</a> by Joe Taylor K1JT, Steve Franke K9AN and the WSJT Development Group: the FT8 and FT4 modes and their message formats</li>
+    <li><a href="https://js8call.com">JS8Call</a> by Jordan Sherer KN4CRD and contributors: the JS8 mode, ported into Procyon</li>
     <li><a href="https://sourceforge.net/projects/jtdx/">JTDX</a>: an idea used in tpdec, Procyon's decoder</li>
     <li><a href="https://hamlib.github.io">Hamlib</a>: radio control</li>
     <li><a href="https://www.country-files.com">Big CTY</a> by Jim Reisert AD1C: country lookups</li>
